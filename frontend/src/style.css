@@ -1,0 +1,334 @@
+
+:root {
+  font-family: Arial, sans-serif;
+  color: #172033;
+  background: #f5f7fb;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+button, input, textarea, select {
+  font: inherit;
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+header {
+  height: 68px;
+  background: white;
+  border-bottom: 1px solid #e6eaf0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 5%;
+}
+
+.brand {
+  font-size: 21px;
+  font-weight: bold;
+  color: #3157d5;
+}
+
+.header-right {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  font-size: 13px;
+  color: #657086;
+}
+
+main {
+  width: 90%;
+  max-width: 1100px;
+  margin: 40px auto;
+  flex: 1;
+}
+
+footer {
+  text-align: center;
+  color: #8b94a5;
+  font-size: 12px;
+  padding: 20px;
+}
+
+h1 {
+  font-size: 30px;
+  margin: 5px 0;
+}
+
+h2 {
+  font-size: 20px;
+}
+
+h3 {
+  margin: 0 0 8px;
+}
+
+p {
+  line-height: 1.5;
+}
+
+.eyebrow {
+  color: #3157d5;
+  font-size: 11px;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.muted {
+  color: #778196;
+  font-size: 13px;
+}
+
+.card {
+  background: white;
+  border: 1px solid #e8ecf2;
+  border-radius: 12px;
+  padding: 22px;
+}
+
+.auth {
+  max-width: 440px;
+  margin: 35px auto;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+label {
+  font-size: 13px;
+  font-weight: bold;
+  margin-top: 5px;
+}
+
+input, textarea, select {
+  width: 100%;
+  padding: 11px;
+  border: 1px solid #dce2eb;
+  border-radius: 8px;
+  background: white;
+  color: #172033;
+  outline: none;
+}
+
+input:focus, textarea:focus, select:focus {
+  border-color: #5475e5;
+}
+
+textarea {
+  min-height: 75px;
+  resize: vertical;
+}
+
+button {
+  padding: 11px 16px;
+  margin-top: 8px;
+  border: none;
+  border-radius: 8px;
+  background: #3157d5;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #2548bd;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+button.secondary {
+  background: #edf1f8;
+  color: #44516b;
+}
+
+button.link {
+  background: none;
+  color: #3157d5;
+  padding: 0;
+}
+
+.switch {
+  text-align: center;
+  font-size: 13px;
+  color: #778196;
+}
+
+.error {
+  color: #c03948;
+  font-size: 13px;
+}
+
+.notice {
+  background: #edf4ff;
+  border: 1px solid #d7e5ff;
+  color: #3157a8;
+  border-radius: 8px;
+  padding: 10px;
+  font-size: 13px;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  margin: 25px 0;
+}
+
+.stat {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.stat span {
+  color: #778196;
+  font-size: 13px;
+}
+
+.stat strong {
+  font-size: 29px;
+}
+
+.tabs {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin: 22px 0 15px;
+}
+
+.tabs button {
+  text-transform: capitalize;
+}
+
+.tabs button.active {
+  background: #203f9e;
+}
+
+.search {
+  max-width: 440px;
+  margin: 8px 0 18px;
+}
+
+.table-wrap {
+  overflow-x: auto;
+  background: white;
+  border: 1px solid #e8ecf2;
+  border-radius: 12px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 650px;
+  font-size: 13px;
+}
+
+th, td {
+  text-align: left;
+  padding: 13px 15px;
+  border-bottom: 1px solid #edf0f4;
+}
+
+th {
+  background: #f8f9fc;
+  color: #657086;
+  font-size: 11px;
+}
+
+td {
+  color: #39445a;
+}
+
+.form-card {
+  max-width: 560px;
+}
+
+.store-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(245px, 1fr));
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.store-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.store-card select {
+  max-width: 150px;
+}
+
+.rating {
+  font-size: 18px;
+  font-weight: bold;
+  margin: 3px 0;
+}
+
+.rating small {
+  font-size: 12px;
+  color: #778196;
+  font-weight: normal;
+}
+
+.big-rating {
+  font-size: 28px;
+  color: #d18a19;
+}
+
+.password-box {
+  margin-top: 28px;
+  max-width: 520px;
+}
+
+.password-box summary {
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.password-box form {
+  max-width: 400px;
+}
+
+@media (max-width: 650px) {
+  main {
+    margin: 25px auto;
+  }
+
+  h1 {
+    font-size: 25px;
+  }
+
+  .stats {
+    grid-template-columns: 1fr;
+  }
+
+  header {
+    padding: 0 16px;
+  }
+
+  .header-right {
+    gap: 8px;
+    font-size: 11px;
+  }
+}
