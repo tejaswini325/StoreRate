@@ -54,4 +54,5 @@ Open http://localhost:5173
 4. Log in as the store owner to see the store's average rating and ratings list.
 
 This is a learning starter, not a production-ready deployment.
-"# StoreRate" 
+
+## Author: Tejaswini M V
